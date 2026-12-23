@@ -2,6 +2,8 @@
 
 An Android joystick app that drives the ROS 2 turtlesim robot through rosbridge.
 
+![Joystick app and ROS 2 turtle demo](demo.gif)
+
 ## How it works
 Phone app → USB (adb reverse) → rosbridge → `/turtle1/cmd_vel` → turtlesim
 
